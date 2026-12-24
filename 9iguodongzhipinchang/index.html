@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9i果冻制品厂_果冻代工定制_9i果冻制品厂OEM</title>
+<meta name="description" content="9i果冻制品厂专注果冻代工与OEM定制，自有洁净车间与检测实验室，提供果冻、吸吸冻、布丁等品类从配方到出货的一站式生产服务。">
+<meta name="keywords" content="9i果冻制品厂,果冻代工,果冻OEM,果冻定制生产">
+<meta property="og:title" content="9i果冻制品厂_果冻代工定制_9i果冻制品厂OEM">
+<meta property="og:description" content="9i果冻制品厂专注果冻代工与OEM定制，自有洁净车间与检测实验室，一站式生产服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.9i-jellyworks.example/">
+<style>
+:root{
+  --brand:#5b2ce0;
+  --brand-2:#8a63f2;
+  --brand-soft:#efeaff;
+  --accent:#23c9b6;
+  --ink:#1c1a2e;
+  --ink-2:#4a4760;
+  --line:#e2dff0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,22,80,.08);
+  --shadow-lg:0 18px 46px rgba(35,22,80,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.5vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:8px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;letter-spacing:.5px;
+  font-size:clamp(1.05rem,2.4vw,1.3rem);
+  color:var(--brand);
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:12px;padding:.45rem .8rem;font-weight:700;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand);transform:translateY(-1px)}
+.main-nav a.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border:none;border-radius:12px;padding:.55rem 1.1rem;font-weight:700;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+  white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,7vw,5rem) 0 clamp(2.5rem,6vw,4.5rem);
+  background:
+    radial-gradient(1000px 480px at 88% -10%,rgba(138,99,242,.28),transparent 62%),
+    radial-gradient(760px 420px at 4% 110%,rgba(35,201,182,.22),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.25;
+  margin:.9rem 0 .6rem;letter-spacing:-.5px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.9vw,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.4rem;border-radius:13px;font-weight:700;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:24px;box-shadow:var(--shadow-lg);border:1px solid #fff;aspect-ratio:4/3;object-fit:cover;
+}
+.float-card{
+  position:absolute;right:-4px;bottom:-18px;
+  background:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+  animation:floaty 4.5s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,3.2vw,2.05rem);margin:.55rem 0 .5rem;line-height:1.3;letter-spacing:-.4px;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfc4f7}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#dff6f2);color:var(--brand);
+  font-weight:800;font-size:1rem;margin-bottom:.7rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-weight:700;font-size:.88rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.search-input{
+  margin-left:auto;min-width:200px;flex:1 1 200px;max-width:320px;
+  padding:.55rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);
+}
+.search-input::placeholder{color:#9a97b0}
+.product{
+  display:flex;flex-direction:column;overflow:hidden;padding:0;
+}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.product .body{padding:1.1rem 1.2rem 1.25rem}
+.product .spec{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.4px}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);display:inline-flex;gap:.4rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.is-liked{background:#ffeaf2;border-color:#f5a8c6;color:#c2356c}
+.like-btn.is-liked .heart{transform:scale(1.18)}
+.heart{display:inline-block;transition:transform .2s}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);transition:all .2s;
+}
+.fav-btn.is-fav{background:#eaf9f6;border-color:#7fdccd;color:#0e8a7a}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem 1.2rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.2rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:800;font-size:.8rem;padding:.28rem .65rem;border-radius:999px;
+  box-shadow:var(--shadow);
+}
+.step h3{margin:.5rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* quote / highlight band */
+.band{
+  background:linear-gradient(135deg,#2a1a63,#4b2bb8 55%,#0f8f84);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;inset:auto -60px -110px auto;width:320px;height:320px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+}
+.band h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:.4rem 0 .7rem}
+.band p{color:rgba(255,255,255,.86);max-width:64ch;margin:0}
+.band .tag{background:rgba(255,255,255,.16);color:#fff}
+.band-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem;position:relative;z-index:1}
+.band-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1rem}
+.band-stats b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem)}
+.band-stats span{font-size:.84rem;color:rgba(255,255,255,.78)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-weight:700;font-size:1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q{background:var(--brand-soft)}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.78rem;
+  display:grid;place-items:center;margin-top:.2rem;
+}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.contact-card h3{margin-top:0}
+.contact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.contact-list li{display:flex;gap:.7rem;color:var(--ink-2);font-size:.95rem}
+.contact-list strong{color:var(--ink)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.35rem}
+.field input,.field textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;
+  background:var(--bg);color:var(--ink);font:inherit;transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(138,99,242,.14);outline:none}
+.form-note{font-size:.84rem;color:var(--ink-2);margin:.6rem 0 0}
+.toast-wrap{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:99;display:grid;gap:.5rem;justify-items:center}
+.toast{
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;transform:translateY(12px);animation:toastIn .3s forwards;
+}
+@keyframes toastIn{to{opacity:1;transform:translateY(0)}}
+
+/* footer */
+.site-footer{
+  background:linear-gradient(180deg,#231a4d,#150f33);color:#cfc8f0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:.2rem 0 .9rem;font-size:1rem}
+.site-footer p{font-size:.9rem;color:#bfb7e4;margin:.2rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;color:#cfc8f0;transition:color .2s}
+.site-footer a:hover{color:#9ff3e6}
+.footer-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.7rem}
+.footer-logo .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;font-size:.76rem;color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#a79ed0;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:22px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.15rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .float-card{right:6px;bottom:-14px}
+  .split{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.75rem .9rem}
+  .header-cta{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid-4,.grid-3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .band-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-input{margin-left:0;max-width:none;flex:1 1 100%}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9i果冻制品厂首页">
+      <span class="mark" aria-hidden="true">9i</span>
+      <span>9i果冻制品厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#strength">工厂实力</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#quality">品控保障</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" onclick="copyLink()">复制本页链接</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">果冻代工 · OEM / ODM 定制</span>
+        <h1 id="heroTitle">9i果冻制品厂 <span>让好果冻从配方走向货架</span></h1>
+        <p class="lead">
+          9i果冻制品厂是一家专注果冻研发与规模化生产的代工企业，车间按洁净标准分区管理，配备配方实验室与出厂检测流程。
+          从口味打样、包装设计到批量出货，全程由同一个项目组对接，帮助品牌方把一支新品在可控周期内稳定做出来。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#contact">获取打样报价</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12 条</b><span>自动化灌装产线</span></div>
+          <div class="stat"><b>7 天</b><span>常规口味打样周期</span></div>
+          <div class="stat"><b>96.5%</b><span>批次一次交检合格率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=900&q=80"
+             alt="9i果冻制品厂洁净车间内整齐排列的果冻半成品，呈现半透明质感" width="900" height="675" loading="eager">
+        <div class="float-card"><span aria-hidden="true">●</span> 当日订单 48 小时内反馈</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRENGTH -->
+  <section id="strength" aria-labelledby="strengthTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">工厂实力</span>
+        <h2 id="strengthTitle">为什么品牌方愿意把果冻订单交给 9i果冻制品厂</h2>
+        <p>稳定的产能、可追溯的原料与弹性的最小起订量，是食品代工最实在的三件事。我们把这三件事拆成可核对的指标，而不是笼统的承诺。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">产</div>
+          <h3>规模化的柔性产能</h3>
+          <p>12 条灌装线可按规格快速切换，小批量试产与旺季追单共用一套工艺标准，避免同一配方在不同产线出现口感漂移。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">研</div>
+          <h3>自有配方实验室</h3>
+          <p>实验室常备上百组胶体复配方案，可根据客户目标口感调整弹韧度与析水率，减少反复试错带来的人力和时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">溯</div>
+          <h3>原料可追溯</h3>
+          <p>白砂糖、浓缩果汁、魔芋胶等主要原料入库即建档，批次号可回溯到供应商与到货检验记录，便于应对渠道的供应商审核。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">包</div>
+          <h3>包装配套能力</h3>
+          <p>吸吸嘴袋、杯装、条状袋等常见形态均有成熟配套，包装打样与内容物打样同步推进，缩短整体上市准备时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">检</div>
+          <h3>出厂批批检测</h3>
+          <p>每批产品出厂前完成感官、理化与微生物项目的常规检测，随货提供检验报告，方便客户在收货端直接完成验收。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">服</div>
+          <h3>专属项目对接</h3>
+          <p>从打样到交付由固定项目人员跟进，进度节点可随时查询，遇到配方分歧能在当日组织内部评审并给出结论。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">产品系列</span>
+        <h2 id="productsTitle">9i果冻制品厂常做品类与规格</h2>
+        <p>下面这些品类均为常规可接单方向，实际配方与规格可按客户需求调整。点击标签筛选，或在搜索框输入关键词查看对应条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="吸吸冻" aria-pressed="false">吸吸冻</button>
+        <button class="chip" data-cat="杯装" aria-pressed="false">杯装果冻</button>
+        <button class="chip" data-cat="布丁" aria-pressed="false">布丁</button>
+        <button class="chip" data-cat="功能" aria-pressed="false">功能向果冻</button>
+        <input class="search-input" id="searchInput" type="search" placeholder="输入品类或关键词，如：吸吸冻" aria-label="搜索产品">
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="product card" data-cat="吸吸冻" data-keywords="吸吸冻 果汁 儿童 嘴袋">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="9i果冻制品厂生产的果汁吸吸冻，透明袋装呈现果味液体质感" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="spec">吸吸冻 · 60g–150g</span>
+            <h3>果汁吸吸冻系列</h3>
+            <p>以浓缩果汁为基底，口感清透不腻，适合儿童零食与便利店铺货，袋型与吸嘴规格可选。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="128"><span class="heart" aria-hidden="true">♥</span><span class="num">128</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card" data-cat="杯装" data-keywords="杯装果冻 椰果 水果 盒装">
+          <img src="https://images.unsplash.com/photo-1571197999011-3a6c1d3c5a0f?auto=format&fit=crop&w=700&q=80" alt="9i果冻制品厂杯装果冻产品，杯内可见椰果与水果颗粒" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="spec">杯装 · 80g–220g</span>
+            <h3>椰果水果杯装果冻</h3>
+            <p>椰果与果粒复配，咀嚼感明显，常用于商超散装陈列与礼盒组合装，封膜可印客户品牌。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="96"><span class="heart" aria-hidden="true">♥</span><span class="num">96</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card" data-cat="布丁" data-keywords="布丁 焦糖 蛋奶 冷藏">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=80" alt="9i果冻制品厂制作的焦糖布丁，表面光滑带焦糖色泽" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="spec">布丁 · 90g–120g</span>
+            <h3>焦糖蛋奶布丁</h3>
+            <p>奶香醇厚、组织结构细腻，可按客户要求调整甜度与凝固强度，支持配酱杯分离包装。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="74"><span class="heart" aria-hidden="true">♥</span><span class="num">74</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card" data-cat="功能" data-keywords="功能果冻 低糖 膳食纤维 代餐">
+          <img src="https://images.unsplash.com/photo-1621263764928-df1444c5eac8?auto=format&fit=crop&w=700&q=80" alt="9i果冻制品厂低糖果冻产品，展示清爽的浅色内容物" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="spec">功能向 · 30g–100g</span>
+            <h3>低糖膳食纤维果冻</h3>
+            <p>以赤藓糖醇与膳食纤维复配，适合对糖分敏感的人群，条装形态便于随身携带。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="112"><span class="heart" aria-hidden="true">♥</span><span class="num">112</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card" data-cat="吸吸冻" data-keywords="吸吸冻 乳酸菌 酸奶 儿童">
+          <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=700&q=80" alt="9i果冻制品厂乳酸菌风味吸吸冻，呈现奶白色半凝固状态" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="spec">吸吸冻 · 100g</span>
+            <h3>乳酸菌风味吸吸冻</h3>
+            <p>酸甜平衡、入口顺滑，适合便利店与校园渠道，可搭配果粒形成多层次口感。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="88"><span class="heart" aria-hidden="true">♥</span><span class="num">88</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card" data-cat="杯装" data-keywords="杯装 果肉果冻 礼盒 节日">
+          <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=700&q=80" alt="9i果冻制品厂果肉杯装果冻，杯体透出水果颗粒" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="spec">杯装 · 150g</span>
+            <h3>大颗粒果肉果冻</h3>
+            <p>果肉占比可调，适合节日礼盒与团购渠道，外箱可做定制印刷与整箱条码管理。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="63"><span class="heart" aria-hidden="true">♥</span><span class="num">63</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的产品，试试更换关键词或点击“全部”查看所有品类。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">合作流程</span>
+        <h2 id="processTitle">与 9i果冻制品厂合作的四个阶段</h2>
+        <p>流程尽量做得透明：每个阶段都有明确的交付物，客户能清楚知道下一步要准备什么、需要多久。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>确认品类、规格、目标口感、包装形态与预计首批数量，形成书面需求单后再进入打样。</p>
+        </article>
+        <article class="step">
+          <h3>配方打样</h3>
+          <p>实验室在 7 个工作日内提供常规口味样品，附初步理化指标，客户可进行感官对比与调整。</p>
+        </article>
+        <article class="step">
+          <h3>确认生产</h3>
+          <p>样品定版后锁定配方与包材版本，排入生产计划，大货前保留封样以便出问题时可对照。</p>
+        </article>
+        <article class="step">
+          <h3>出货交付</h3>
+          <p>完成出厂检测并随货提供检验报告，按客户要求安排装车或物流对接，交付后持续跟进反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY BAND -->
+  <section id="quality" aria-labelledby="qualityTitle">
+    <div class="container">
+      <div class="band">
+        <span class="tag">品控保障</span>
+        <h2 id="qualityTitle">把稳定性写进每一个生产环节</h2>
+        <p>
+          果冻看似简单，实际对胶体配比、杀菌温度与冷却节奏非常敏感。9i果冻制品厂把关键控制点固化在工艺文件中，
+          并对每批成品留样，出现口感或外观偏差时可迅速定位到具体环节，而不是靠经验猜测。
+        </p>
+        <div class="band-stats">
+          <div><b>留样 90 天</b><span>每批成品保留对照样</span></div>
+          <div><b>关键点 26 项</b><span>工艺参数逐项记录</span></div>
+          <div><b>双人复核</b><span>配方投放交叉确认</span></div>
+          <div><b>月度回顾</b><span>不良率趋势定期复盘</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <span class="tag">关于工厂</span>
+        <h2 id="aboutTitle" style="font-size:clamp(1.4rem,3.2vw,2.05rem);margin:.55rem 0 .6rem;line-height:1.3;">一支果冻背后的产线与人</h2>
+        <p style="color:var(--ink-2)">
+          9i果冻制品厂把研发与生产放在同一片厂区，配方人员可以随时走到产线看样品状态，
+          这在口感调整阶段尤其重要。厂区按原辅料存放、灌装、杀菌、包装分区布置，人流与物流分开通行，
+          减少交叉污染风险。
+        </p>
+        <ul class="checklist">
+          <li>灌装区恒温控制，减少环境温度波动对凝固状态的影响。</li>
+          <li>杀菌环节采用分段升温曲线，兼顾口感与货架稳定。</li>
+          <li>包装材料入库前完成外观与印刷色差抽检。</li>
+          <li>成品库按批次分区堆放，支持先进先出与批次追溯。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80"
+           alt="9i果冻制品厂生产车间内的自动化设备与操作人员" width="800" height="640" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">代工前最常被问到的几个问题</h2>
+        <p>下面整理了客户在初次接洽时提到频率较高的疑问，点击问题即可展开查看答复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">最小起订量是多少？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规杯装与吸吸冻一般以 5000 件起订，特殊规格或定制袋型会根据包材起订量重新测算，接洽时可按实际需求单独确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">打样需要多长时间？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规口味打样约 7 个工作日，涉及新包材或复杂复配的方案会相应延长，项目人员会在需求确认时给出明确时间节点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否使用客户自有配方？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。客户提供配方或样品后，工厂会进行工艺可行性评估，确认胶体体系与杀菌条件匹配后再安排试产，并签署保密约定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品保质期如何确定？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>依据配方体系、包装形式与杀菌工艺综合验证，通过加速与常温留样观察确定标注保质期，并在出厂时随货提供检测报告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持贴牌和包装设计吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>支持贴牌生产，包装可由客户提供设计稿，也可由工厂配合完成结构确认与印刷打样，确保内容物与包材尺寸匹配。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">联系我们</span>
+        <h2 id="contactTitle">把需求发给 9i果冻制品厂</h2>
+        <p>填写下方表单，或直接通过电话与邮箱联系。我们会先了解品类与数量，再给出打样与生产建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>直接联系</h3>
+          <ul class="contact-list">
+            <li><span>☎</span><span><strong>商务电话：</strong>400-800-9i00（工作日 9:00–18:00）</span></li>
+            <li><span>✉</span><span><strong>邮箱：</strong>oem@9i-jellyworks.example</span></li>
+            <li><span>⌂</span><span><strong>厂址：</strong>果冻产业园区 9i 路 18 号</span></li>
+            <li><span>⏱</span><span><strong>响应时间：</strong>工作日 24 小时内回复</span></li>
+          </ul>
+        </div>
+        <form class="contact-card" id="contactForm" novalidate>
+          <h3>留言咨询</h3>
+          <div class="field">
+            <label for="cname">称呼 *</label>
+            <input id="cname" name="cname" type="text" placeholder="请输入您的姓名或公司名称" required>
+          </div>
+          <div class="field">
+            <label for="cphone">联系方式 *</label>
+            <input id="cphone" name="cphone" type="text" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="cmsg">需求描述</label>
+            <textarea id="cmsg" name="cmsg" rows="4" placeholder="例如：需要吸吸冻代工，首批 8000 件，目标口感清爽"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-note">提交后信息仅用于本次业务沟通，我们不会向第三方提供。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true">9i</span><span>9i果冻制品厂</span></div>
+        <p>专注果冻代工与定制生产，覆盖吸吸冻、杯装果冻、布丁及功能向果冻等品类，提供从配方到出货的一站式服务。</p>
+      </div>
+      <div>
+        <h4>产品方向</h4>
+        <ul>
+          <li><a href="#products">果汁吸吸冻</a></li>
+          <li><a href="#products">椰果杯装果冻</a></li>
+          <li><a href="#products">焦糖蛋奶布丁</a></li>
+          <li><a href="#products">低糖膳食纤维果冻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#strength">工厂实力</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#quality">品控保障</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系渠道</h4>
+        <ul>
+          <li><a href="#contact">在线留言</a></li>
+          <li><a href="#contact">打样报价</a></li>
+          <li><a href="#contact">到厂参观预约</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 9i果冻制品厂 · 保留所有权利</span>
+      <span>果冻代工 | 果冻OEM | 果冻定制生产</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toastWrap = document.getElementById('toastWrap');
+  function toast(msg){
+    var el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    toastWrap.appendChild(el);
+    setTimeout(function(){
+      el.style.transition = 'opacity .3s, transform .3s';
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(10px)';
+      setTimeout(function(){ el.remove(); }, 320);
+    }, 1900);
+  }
+
+  /* ---- 复制链接 ---- */
+  window.copyLink = function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  };
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    ta.remove();
+  }
+
+  /* ---- 产品筛选 & 搜索 ---- */
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.product'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---- 点赞数字变化 ---- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var liked = likeBtn.classList.toggle('is-liked');
+      numEl.textContent = liked ? base + 1 : base;
+      if(liked){ toast('已点赞这款产品'); }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var isFav = favBtn.classList.toggle('is-fav');
+      favBtn.textContent = isFav ? '已收藏' : '收藏';
+      toast(isFav ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---- 联系表单 ---- */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.cname.value.trim();
+    var phone = form.cphone.value.trim();
+    if(!name || !phone){
+      toast('请先填写称呼和联系方式');
+      return;
+    }
+    toast('需求已提交，我们会尽快与您联系');
+    form.reset();
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "9i果冻制品厂",
+  "alternateName": "9i果冻制品厂OEM",
+  "description": "9i果冻制品厂专注果冻代工与OEM定制，提供吸吸冻、杯装果冻、布丁及功能向果冻的配方研发与生产服务。",
+  "url": "https://www.9i-jellyworks.example/",
+  "email": "oem@9i-jellyworks.example",
+  "telephone": "400-800-9i00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "果冻产业园区 9i 路 18 号",
+    "addressCountry": "CN"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "果汁吸吸冻代工"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "椰果杯装果冻代工"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "焦糖蛋奶布丁代工"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "低糖膳食纤维果冻代工"}}
+  ]
+}
+</script>
+</body>
+</html>
